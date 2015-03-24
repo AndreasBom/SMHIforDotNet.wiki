@@ -6,7 +6,7 @@ Arbetsmoment som ska genomföras denna veckan:
 | Kursintro      |Föreläsning          |Genomförd     | 120 min        | 120 min        |
 |                |Föreläsnig           |Ej Genomförd   | 120 min        |                |
 |                |Genomgång kursmatrial|Pågående      | 120 min        |                |
-|                |Strukturera Wiki     |Pågående      | 60 min         |                |
+|                |Strukturera Wiki + Tidrapport    |Pågående      | 60 min         |                |
 |                |Läs 3 post-mortems   | Genomförd      |                | 20 min         |
 |1 - Vision -Bakgrund |Sök efter liknande produkter/lösningar|Genomförd| | 60 min | |
 |2 - Vision -Bakgrund | Sammanfatta vad som framkom i punkt 1| Ej Genomförd | 60 min | |
