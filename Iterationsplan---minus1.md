@@ -12,4 +12,5 @@ Arbetsmoment som ska genomföras denna veckan:
 |2 - Vision -Bakgrund | Sammanfatta vad som framkom i punkt 1| | 60 min | |
 |3 - Vision - Teknik | Sök efter vilken teknik som används | | 30 min |  |
 |4 - Vision - Teknik | Sammanfatta vad som framkom i punkt 3 | | 60 min | |
+| 1 - Plan iteration 0 | Skriv en plan för nästkommande vecka | | 120 min | |
 
