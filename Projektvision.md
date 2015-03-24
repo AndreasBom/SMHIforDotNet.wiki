@@ -11,7 +11,7 @@ Beskriv de tilltänkta användarna, ju mindre generell din beskrivning är desto
 
 
 ## Beskriv konkurrerande och liknande system. 
-Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, GitHub och Bitbucket. Det finns en blogg där en programmerare påstår sig ha skrivit ett bibliotek, men det finns ingen länk till själva bibliotet, och han själv skriver att dokumentation saknas. På Github och Bitbucket finns det några enstaka program som använder SMHI's API, men de använder klasser som tillhör projektet, och är inte utformade som ett bibliotek. SMHI's själva säger att de inte känner till något parsers (tolkare) (inte riktigt samma sak) för deras API.   
+Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, GitHub och Bitbucket. Det finns en blogg där en programmerare påstår sig ha skrivit ett bibliotek, men det finns ingen länk till själva bibliotet, och han själv skriver att dokumentation saknas. På Github och Bitbucket finns det några enstaka program som använder SMHI's API tillsammans med C#, och som samtidigt är sökbara på "SMHI". De använder APIet i klasser som tillhör projektet, och är inte utformade som ett bibliotek. SMHI's själva säger att de inte känner till något parsers (tolkare) (inte riktigt samma sak) för deras API.   
 
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points 
