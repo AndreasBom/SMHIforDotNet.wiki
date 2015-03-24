@@ -1,5 +1,6 @@
-## Bakgrund
-Beskriv det problem systemet skall lösa, alternativt det behov eller den möjlighet som finns med det nya systemet.
+## Bakgrund/Syfte
+Syftet med projektet är att skapa en REST API Wrapper för .NET (skrivet i C#) av SMHI's väderdata. En wrapper (ibland kallad library-wrapper, wrapper-library eller bibliotek) används för att möjliggöra programmering mellan inkompatibla gränssnitt/dataformat, eller förenkla programmering genom att 'wrappern' utför flera subrutiner vid ett proceduranrop.
+SMHI levererar väderdata genom teknologin REST. För att underlätta utveckling av väderapplikationer, ska wrappern tillgodose att metoder och procedurer som returnerar användbar data. Det innebär att programmeraren inte behöver skriva all kod som krävs för att ta emot data via REST, utan istället kan det räcka med att ett objekt skapas och därefter anropa en metod.
 
 
 ## Användargrupper
@@ -10,7 +11,7 @@ Beskriv de tilltänkta användarna, ju mindre generell din beskrivning är desto
 
 
 ## Beskriv konkurrerande och liknande system. 
-Vad gör dessa unika, vilka svagheter respektive styrkor har de, vilken målgrupp vänder de sig till? Försök att tänka brett och generellt (det kanske inte finns något annat system som är exakt samma som det du tänker göra); t.ex. hur löser användarna det problem du tänkt lösa i dagsläget?
+Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, GitHub och Bitbucket. Det finns en blogg där en programmerare påstår sig ha skrivit ett bibliotek, men det finns ingen länk till själva bibliotet, och han själv skriver att dokumentation saknas. På Github och Bitbucket finns det några enstaka program som använder SMHI's API, men de använder klasser som tillhör projektet, och är inte utformade som ett bibliotek. SMHI's själva säger att de inte känner till något parsers (tolkare) (inte riktigt samma sak) för deras API.   
 
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points 
@@ -18,7 +19,7 @@ Ett baskrav är ett krav på en hög nivå och innehåller inga detaljer, detalj
 
 
 ## Teknik 
-I detta projekt för vi även in ett avsnitt kring tekniker du tänkt använda dig av, då detta är en viktig punkt i dessa projekt. Tekniker kan väljas utifrån tidigare erfarenhet, att man vill testa eller lära sig något, industristandard, tillgänglighet, etc. Teknik kan vara alltifrån val av programmeringsspråk, speciella api:er, ramverk, hårdvaruplattformar, servermjukvaror etc.
+Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer att programmera mot ett specifikt gränssnitt tror jag att TDD (Test Driven Development) kan vara en bra arbetsmetod. Jag kommer i så stor utsträckning som möjligt följa Microsofts konventioner för  (Design Guidelines for Developing Class Libraries) 
 
 
 
