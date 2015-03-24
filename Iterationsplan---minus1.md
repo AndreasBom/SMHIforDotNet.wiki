@@ -14,6 +14,6 @@ Arbetsmoment som ska genomföras denna veckan:
 |4 - Vision - Teknik | Sammanfatta vad som framkom i punkt 3 | | 60 min | |
 | 1 - Plan iteration 0 | Skriv en plan för nästkommande vecka | | 120 min | |
 |.....|.....|.....|.....|.....|
-| | | Summa: | 780 min ( 13 timmar | |
+| | | Summa: | 780 min (13 timmar) | |
 | | | Tid sedan föregående iteration | | 0 |
 | | | Total tid i projektet | | 0 |
