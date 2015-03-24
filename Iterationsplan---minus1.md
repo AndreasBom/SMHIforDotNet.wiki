@@ -7,7 +7,7 @@ Arbetsmoment som ska genomföras denna veckan:
 |                |Genomgång kursmatrial|Pågående      | 120 min        |                |
 |                |Strukturera Wiki     |Pågående      | 60 min         |                |
 |                |Läs 3 post-mortems   | Genomförd      |                | 20 min         |
-|1 - Vision -Bakgrund |Sök efter liknande produkter/lösningar|Genomförd| | 60 min |
+|1 - Vision -Bakgrund |Sök efter liknande produkter/lösningar|Genomförd| | 60 min | |
 |2 - Vision -Bakgrund | Sammanfatta vad som framkom i punkt 1| Ej Genomförd | 60 min | |
 |3 - Vision - Teknik | Sök efter vilken teknik som används | Genomförd | 30 min | 30 min |
 |4 - Vision - Teknik | Sammanfatta vad som framkom i punkt 3 | Ej Genomförd | 60 min | |
