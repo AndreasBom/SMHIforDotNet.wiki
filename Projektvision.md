@@ -1,6 +1,6 @@
 ## Bakgrund/Syfte
 En wrapper (ibland kallad library-wrapper, wrapper-library eller bibliotek) används för att möjliggöra programmering mellan inkompatibla gränssnitt/dataformat, eller förenkla programmering genom att 'wrappern' utför flera subrutiner vid ett proceduranrop.
-Syftet med projektet är att skapa en REST API Wrapper för .NET (skrivet i C#) av SMHI's väderdata. SMHI levererar väderdata genom teknologin REST. För att underlätta utveckling av väderapplikationer, ska wrappern tillgodose att metoder och procedurer som returnerar användbar data. Det innebär att programmeraren inte behöver skriva all kod som krävs för att ta emot data via REST, utan istället kan det räcka med att ett objekt skapas och därefter anropa en metod.
+Syftet med detta projekt är att skapa en REST API Wrapper för .NET (skrivet i C#) av SMHI's väderdata. SMHI levererar väderdata genom teknologin REST. För att underlätta utveckling av väderapplikationer, ska wrappern tillgodose att metoder och procedurer som returnerar användbar data. Det innebär att programmeraren inte behöver skriva all kod som krävs för att ta emot data via REST, utan istället kan det räcka med att ett objekt skapas och därefter anropa en metod.
 
 
 ## Användargrupper
