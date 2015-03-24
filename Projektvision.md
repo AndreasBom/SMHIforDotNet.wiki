@@ -23,6 +23,7 @@ Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer
 
 
 
-## Ditt namn och program du läser
+Andreas Bom, ab22cw
+WP-14
 
 
