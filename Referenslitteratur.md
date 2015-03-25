@@ -10,6 +10,7 @@ Här försöker jag samla referenser som jag har studerat för att kunna genomf�
 
 ### Interface
 [DotNetPerls - Interface C#] (http://www.dotnetperls.com/interface)
+[CSharp.net - Interfaces] (http://csharp.net-tutorials.com/classes/interfaces/)
 
 ### SMHI
 [Tekniska frågor] (http://www.smhi.se/klimatdata/oppna-data/tekniska-fragor-och-svar-1.76975)
