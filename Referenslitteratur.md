@@ -8,6 +8,9 @@ Här försöker jag samla referenser som jag har studerat för att kunna genomf�
  (http://visualstudiomagazine.com/articles/2013/07/29/test-driven-development-with-visual-studio-2012.aspx)  
 [.NET TDD,Test Driven Development, by example - Part 1] (http://www.codeproject.com/Articles/560137/NET-TDD-Test-Driven-Development-by-example-Part)
 
+### Interface
+[DotNetPerls - Interface C#] (http://www.dotnetperls.com/interface)
+
 ### SMHI
 [Tekniska frågor] (http://www.smhi.se/klimatdata/oppna-data/tekniska-fragor-och-svar-1.76975)
 
