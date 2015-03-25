@@ -1,5 +1,5 @@
 ## Referenser
-Här försöker jag samla referenser som jag har studerat för att kunna genomföra projektet. 
+Här samlar jag ett axplock av referenser som jag har studerat för att kunna genomföra projektet. 
 
 
 ### TDD
