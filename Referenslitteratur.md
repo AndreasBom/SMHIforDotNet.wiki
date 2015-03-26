@@ -9,6 +9,8 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 [.NET TDD,Test Driven Development, by example - Part 1] (http://www.codeproject.com/Articles/560137/NET-TDD-Test-Driven-Development-by-example-Part)   
 [Dependency injection - David Donahue](https://www.youtube.com/watch?v=j6Le6YJH5o8)   
 [Unit Testing and TDD - Daniel Toll](http://orion.lnu.se/pub/education/course/2DV110/ht14/Lectures/lecture_3_part2/lecture_3_part2.mp4)
+[DotNetInterviewQuestions - IOC Explained](https://www.facebook.com/video.php?v=690253231015623)
+
 
 ### Interface
 [DotNetPerls - Interface C#] (http://www.dotnetperls.com/interface)   
