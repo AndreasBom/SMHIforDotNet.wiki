@@ -4,7 +4,7 @@
 
 
 ##Iterationsplaner
-* [Iteration -1](Iterationsplan---minus1)
+* [Iterationsplaner](Iterationsplaner)
 
 
 
