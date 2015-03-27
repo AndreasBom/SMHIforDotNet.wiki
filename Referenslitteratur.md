@@ -10,7 +10,8 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 [Dependency injection - David Donahue(video)](https://www.youtube.com/watch?v=j6Le6YJH5o8)   
 [Unit Testing and TDD - Daniel Toll (video)](http://orion.lnu.se/pub/education/course/2DV110/ht14/Lectures/lecture_3_part2/lecture_3_part2.mp4)   
 [DotNetInterviewQuestions - IOC Explained (video)](https://www.facebook.com/video.php?v=690253231015623)   
-[Dependency Injection using Microsoft Unity Application block (video)] (https://www.youtube.com/watch?v=FuAhnqSDe-o)
+[Dependency Injection using Microsoft Unity Application block (video)] (https://www.youtube.com/watch?v=FuAhnqSDe-o)   
+[Getting Started With Unit Testing (Dependency Injection, IoC Containers, Unity, Moq) (video)](https://www.youtube.com/watch?v=UiOC1jsQI1o)
 
 
 ### Interface
