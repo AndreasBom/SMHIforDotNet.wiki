@@ -23,7 +23,8 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 ### SMHI
 [Tekniska frågor] (http://www.smhi.se/klimatdata/oppna-data/tekniska-fragor-och-svar-1.76975)
 
-
+### REST  
+[Foundations of Programming: Web Services with David Gassner](Lynda)
 
 ##TODO
 ####Referenser som ej har hunnits att studeras
