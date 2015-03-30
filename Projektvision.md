@@ -4,10 +4,11 @@ Syftet med detta projekt är att skapa en REST API Wrapper för .NET (skrivet i 
 
 
 ## Användargrupper
-Beskriv de tilltänkta användarna, ju mindre generell din beskrivning är desto enklare att bygga en bra applikation.
+Målgruppen för produkten är programmerare som vill använda SMHI's öppna väderdata. Den kommer att kunna möjliggöra att programmerare med mindre erfarenhet kan hämta väderdata, utan att de behöver förstå tekniken bakom. Erfarna programmerare kan använda produkten för att effektivisera sitt arbete. 
 
 
 ## Marknad
+Produkten kommer att släppas som Open Source på Github. 
 
 
 ## Beskriv konkurrerande och liknande system. 
@@ -15,6 +16,8 @@ Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, G
 
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points 
+
+
 Ett baskrav är ett krav på en hög nivå och innehåller inga detaljer, detaljerna kommer snarare i kravspecifikationen. Baskraven får gärna vara säljande, lyft fram det som gör din applikation bra, spännande, unik etc. Det är ingen mening med att lista “självklar” funktionalitet som t.ex. att “Användaren ska kunna logga in” (detta hör snarare hemma i kravspecifikationen). Sammantaget så skall baskraven lösa problemet i problembeskrivningen för den tilltänkta målgruppen på ett för marknaden unikt sätt.
 
 
@@ -28,5 +31,4 @@ Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer
 
 Andreas Bom, ab22cw
 WP-14
-
 
