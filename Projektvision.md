@@ -22,8 +22,7 @@ Ett baskrav är ett krav på en hög nivå och innehåller inga detaljer, detalj
 
 
 ## Teknik 
-Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer att programmera mot ett specifikt gränssnitt tror jag att TDD (Test Driven Development) kan vara en bra arbetsmetod. Jag kommer i så stor utsträckning som möjligt följa Microsofts konventioner för utveckling av klassbibliotek ([Design Guidelines for Developing Class Libraries] (https://msdn.microsoft.com/en-us/library/vstudio/ms229042(v=vs.100).aspx)) SMHI's API bygger på tekniken REST, med formaten xml, Atom och json för att komma åt informationen, och formatet csv för leverans av datan. 
-
+Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer att programmera mot ett specifikt gränssnitt tror jag att TDD (Test Driven Development) kan vara en bra arbetsmetod. Jag kommer i så stor utsträckning som möjligt följa Microsofts konventioner för utveckling av klassbibliotek ([Design Guidelines for Developing Class Libraries] (https://msdn.microsoft.com/en-us/library/vstudio/ms229042(v=vs.100).aspx)) SMHI's API bygger på tekniken REST, med formaten xml, Atom, json och csv. 
 
 
 
