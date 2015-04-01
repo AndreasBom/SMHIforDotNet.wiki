@@ -21,7 +21,10 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 [CSharp.net - Interfaces] (http://csharp.net-tutorials.com/classes/interfaces/)
 
 ### SMHI
-[Tekniska frågor] (http://www.smhi.se/klimatdata/oppna-data/tekniska-fragor-och-svar-1.76975)
+[Tekniska frågor] (http://www.smhi.se/klimatdata/oppna-data/tekniska-fragor-och-svar-1.76975)   
+[Observationer API](http://opendata.smhi.se/apidocs/metobs/index.html)   
+[Prognoser API](http://opendata.smhi.se/apidocs/metfcst/index.html)   
+[Användarvilkor](http://www.smhi.se/klimatdata/oppna-data/information-om-oppna-data/villkor-for-anvandning-1.30622)
 
 ### REST  
 [Foundations of Programming: Web Services with David Gassner](Lynda)
