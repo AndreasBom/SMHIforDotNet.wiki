@@ -12,7 +12,7 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 [DotNetInterviewQuestions - IOC Explained (video)](https://www.facebook.com/video.php?v=690253231015623)   
 [Dependency Injection using Microsoft Unity Application block (video)] (https://www.youtube.com/watch?v=FuAhnqSDe-o)   
 [Getting Started With Unit Testing (Dependency Injection, IoC Containers, Unity, Moq) (video)](https://www.youtube.com/watch?v=UiOC1jsQI1o)   
-[Foundations of Programming: Test-Driven Development with Simon Allardice](http://www.lynda.com/)   
+[Foundations of Programming: Test-Driven Development with Simon Allardice (video)](http://www.lynda.com/)   
 
 
 
