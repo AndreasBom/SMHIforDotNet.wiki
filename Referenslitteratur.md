@@ -27,7 +27,7 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 [Användarvilkor](http://www.smhi.se/klimatdata/oppna-data/information-om-oppna-data/villkor-for-anvandning-1.30622)
 
 ### REST  
-[Foundations of Programming: Web Services with David Gassner](Lynda)
+[Foundations of Programming: Web Services with David Gassner (video)](Lynda)
 
 ##TODO
 ####Referenser som ej har hunnits att studeras
