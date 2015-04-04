@@ -1,0 +1,2 @@
+
+[Länk till kravspecifikation](https://www.icloud.com/numbers/AwBWCAESECSggP7Vh8V0ZNQRD-YrL78aKtyWsBT7EAx_u09cSpBAOewI2FJc6ZrDyRLEFKqHuFU-Sj-NhIponW6HGgMCUCAQEEIJsSYJO4fRrY0ALatJOBU_lDdrqBZV_AqDBVDY6DfjLn#Tom_5)
