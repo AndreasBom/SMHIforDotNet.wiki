@@ -16,7 +16,7 @@ Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, G
 
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points 
-Prognoser och observationer från SMHI's öppna data ska ska kunna tillhandahållas genom metodanrop. Genom abstraktion döljs subrutiner som är nödvändiga och användaren kommer inte att behöva ha kunskap om den bakomliggande tekniken som används för leverans av datan. Fördelarna är att mindre mängd kod behövs produceras av användaren, samt att det kommer att vara mindre komplext att få väderdata.  
+Prognoser och observationer från SMHI's öppna data ska ska kunna tillhandahållas genom metodanrop. Genom abstraktion döljs subrutiner som är nödvändiga och användaren kommer inte att behöva ha kunskap om den bakomliggande tekniken som används för leverans av datan. Fördelarna är att användaren behöver producera mindre mängd kod, samt att det kommer att vara mindre komplext att få väderdata.  
 
 
 
@@ -29,4 +29,3 @@ Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer
 
 Andreas Bom, ab22cw
 WP-14
-
