@@ -16,9 +16,8 @@ Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, G
 
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points 
+Prognoser och observationer från SMHI's öppna data ska ska kunna tillhandahållas genom metodanrop. Genom abstraktion döljs subrutiner som är nödvändiga och användaren kommer inte att behöva ha kunskap om den bakomliggande tekniken som används för leverans av datan. Fördelarna är att mindre mängd kod behövs produceras av användaren, samt att det kommer att vara mindre komplext att få väderdata.  
 
-
-Ett baskrav är ett krav på en hög nivå och innehåller inga detaljer, detaljerna kommer snarare i kravspecifikationen. Baskraven får gärna vara säljande, lyft fram det som gör din applikation bra, spännande, unik etc. Det är ingen mening med att lista “självklar” funktionalitet som t.ex. att “Användaren ska kunna logga in” (detta hör snarare hemma i kravspecifikationen). Sammantaget så skall baskraven lösa problemet i problembeskrivningen för den tilltänkta målgruppen på ett för marknaden unikt sätt.
 
 
 ## Teknik 
