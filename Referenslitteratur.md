@@ -26,13 +26,29 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 [Prognoser API](http://opendata.smhi.se/apidocs/metfcst/index.html)   
 [Användarvilkor](http://www.smhi.se/klimatdata/oppna-data/information-om-oppna-data/villkor-for-anvandning-1.30622)
 
-### REST / HttpClient
+### REST / HttpClient / Web service
 [Foundations of Programming: Web Services with David Gassner (video)](Lynda)   
-[calling-a-web-api-from-a-net-client](http://www.asp.net/web-api/overview/advanced/calling-a-web-api-from-a-net-client)
+[calling-a-web-api-from-a-net-client](http://www.asp.net/web-api/overview/advanced/calling-a-web-api-from-a-net-client)   
+[Using the HttpClient to Call REST web services from C#](http://blitzkriegsoftware.net/Blog/DisplayOneBlog/1145)
+[Querying a WebService using LINQ – LINQ to CountryInfo](http://www.dotnetcurry.com/showarticle.aspx?ID=505)   
+
+
+
+### Task<>
+[5 ways to start a task in .net c#](http://dotnetcodr.com/2014/01/01/5-ways-to-start-a-task-in-net-c/)  
+[StackOverflow - Do you have to put Task.Run in a method to make it async?](http://stackoverflow.com/questions/17119075/do-you-have-to-put-task-run-in-a-method-to-make-it-async)   
+[codeproject.com - The Basics of Task Parallelism via C#](http://www.codeproject.com/Articles/189374/The-Basics-of-Task-Parallelism-via-C)   
+
+
+### Kravspecifikation / Dokumentation
+[Exempel på ’verklig’ kravspecifikation - Linköpings Universitet](https://www.ida.liu.se/~TDDI02/owl/diverse/exempel-kravspec.pdf)   
+
+   
+
+
 
 ##TODO
 ####Referenser som ej har hunnits att studeras
 [Lambada](http://tech.pro/tutorial/716/csharp-tutorial-the-lambda-operator)   
 [Lambada](http://blogs.msdn.com/b/ericwhite/archive/2006/10/03/lambda-expressions.aspx)   
 [Moq](https://github.com/Moq/moq4/wiki/Quickstart)
-
