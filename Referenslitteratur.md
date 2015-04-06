@@ -34,7 +34,7 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 
 
 
-### Task<>
+### Task<> / Parallelism
 [5 ways to start a task in .net c#](http://dotnetcodr.com/2014/01/01/5-ways-to-start-a-task-in-net-c/)  
 [StackOverflow - Do you have to put Task.Run in a method to make it async?](http://stackoverflow.com/questions/17119075/do-you-have-to-put-task-run-in-a-method-to-make-it-async)   
 [codeproject.com - The Basics of Task Parallelism via C#](http://www.codeproject.com/Articles/189374/The-Basics-of-Task-Parallelism-via-C)   
