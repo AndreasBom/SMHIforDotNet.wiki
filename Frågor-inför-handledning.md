@@ -10,3 +10,10 @@ Last-Modified: Wed, 01 Apr 2015 08:27:26 GMT
 Content-Type: application/json;charset=UTF-8    
 Content-Encoding: gzip    
 Content-Length: 17236 
+
+
+### * Hur gör man en "Http-Mock"?
+
+### * Borde jag använda Task<>?
+
+### * Skiljer sig dll-filer från exe i syntax?
