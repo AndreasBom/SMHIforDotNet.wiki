@@ -1,4 +1,6 @@
-### * Hur registrerar jag UnityConfig i ett bibliotek? 
+### * Hur ska man undantagshantera i en applikation med flera lager?
+
+### * Hur mockTestar man en HttpResponseMessage? (typ status 200, 404 etc)
 
 
 ### * Hur fungerar cache i HTTP-protokollet?   
