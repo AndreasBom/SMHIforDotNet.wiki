@@ -45,7 +45,9 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 
 
 ### Cache
-[MemoryCache Class (MSDN)](https://msdn.microsoft.com/en-us/library/system.runtime.caching.memorycache(v=vs.110).aspx)
+[MemoryCache Class (MSDN)](https://msdn.microsoft.com/en-us/library/system.runtime.caching.memorycache(v=vs.110).aspx)   
+[MemoryCache - Coders Corner](http://coders-corner.net/2013/05/18/memorycache/)   
+
    
 
 
