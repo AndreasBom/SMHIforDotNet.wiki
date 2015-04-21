@@ -43,6 +43,9 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 ### Kravspecifikation / Dokumentation
 [Exempel på ’verklig’ kravspecifikation - Linköpings Universitet](https://www.ida.liu.se/~TDDI02/owl/diverse/exempel-kravspec.pdf)   
 
+
+### Cache
+[MemoryCache Class (MSDN)](https://msdn.microsoft.com/en-us/library/system.runtime.caching.memorycache(v=vs.110).aspx)
    
 
 
