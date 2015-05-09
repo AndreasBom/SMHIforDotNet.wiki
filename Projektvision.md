@@ -16,14 +16,14 @@ Så vitt jag vet, finns det ingen wrapper till .NET. Jag har letat på google, G
 
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points 
-Prognoser och observationer från SMHI's öppna data ska ska kunna tillhandahållas genom metodanrop. Genom abstraktion döljs subrutiner som är nödvändiga och användaren kommer inte att behöva ha kunskap om den bakomliggande tekniken som används för leverans av datan. Fördelarna är att användaren behöver producera mindre mängd kod, samt att det kommer att vara mindre komplext att få väderdata.  
+Ett urval av prognoser, samt observationer från SMHI's öppna data ska ska kunna tillhandahållas genom metodanrop. Genom abstraktion döljs subrutiner som är nödvändiga och användaren kommer inte att behöva ha kunskap om den bakomliggande tekniken som används för leverans av datan. Fördelarna är att användaren behöver producera mindre mängd kod, samt att det kommer att vara mindre komplext att få väderdata.
+Wrappern kommer att demonstreras med en enklare webbplats.   
 
 
 
 ## Teknik 
 Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer att programmera mot ett specifikt gränssnitt tror jag att TDD (Test Driven Development) kan vara en bra arbetsmetod. Jag kommer i så stor utsträckning som möjligt följa Microsofts konventioner för utveckling av klassbibliotek ([Design Guidelines for Developing Class Libraries] (https://msdn.microsoft.com/en-us/library/vstudio/ms229042(v=vs.100).aspx)) SMHI's API bygger på tekniken REST, med formaten xml, Atom, json och csv. 
-
-
+Demonstrationssidan kommer att programmeras i Asp.net webforms. 
 
 
 
