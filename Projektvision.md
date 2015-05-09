@@ -22,7 +22,7 @@ Wrappern kommer att demonstreras med en enklare webbplats.
 
 
 ## Teknik 
-Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer att programmera mot ett specifikt gränssnitt tror jag att TDD (Test Driven Development) kan vara en bra arbetsmetod. Jag kommer i så stor utsträckning som möjligt följa Microsofts konventioner för utveckling av klassbibliotek ([Design Guidelines for Developing Class Libraries] (https://msdn.microsoft.com/en-us/library/vstudio/ms229042(v=vs.100).aspx)) SMHI's API bygger på tekniken REST, med formaten xml, Atom, json och csv. 
+Programmeringsspråket som kommer att användas är C#. Eftersom jag inte kommer att programmera mot ett specifikt gränssnitt tror jag att TDD (Test Driven Development) kan vara en bra arbetsmetod. Jag kommer i så stor utsträckning som möjligt följa Microsofts konventioner för utveckling av klassbibliotek ([Design Guidelines for Developing Class Libraries] (https://msdn.microsoft.com/en-us/library/vstudio/ms229042(v=vs.100).aspx)) SMHI's API bygger på tekniken REST, med formaten xml, Atom, json och csv. Jag kommer att använda formatet json. 
 Demonstrationssidan kommer att programmeras i Asp.net webforms. 
 
 
