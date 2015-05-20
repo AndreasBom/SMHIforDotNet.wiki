@@ -54,3 +54,17 @@ Skapa ett observationsobjekt och anropa metoden GetMeanTempLatestDay(int Id):
 Skapa ett observationsobjekt och anropa metoden GetMeanTempLatestMonths(int Id):   
 `var obsObj = new WeatherObservation();`   
 `var meanLatestMonths = obsObj.GetMeanTempLatestMonths(71190)`    
+   
+   
+Metoderna returnerar `IEnumerable<ObservationModel>` där ObservationModel har egenskaperna:   
+(DateTime?) To   
+(DateTime?) From   
+(string) Ref   
+(DateTime?) Date    
+(float) Value   
+(string) Quality   
+(DateTime?) Updated   
+(int) ParameterKey   
+(string) ParameterName   
+(string) ParameterSummary   
+(string) ParameterUnit    
