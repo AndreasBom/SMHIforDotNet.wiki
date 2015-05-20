@@ -8,10 +8,12 @@ Skapa ett observationsobjekt och anropa metoden GetWindLatestHour(int Id):
 `var windLatestHour = obsObj.GetWindLatestHour(71190)`   
    
 **Vindhastighet senaste dygnet**   
+Skapa ett observationsobjekt och anropa metoden GetWindLatestHour(int Id):      
 `var obsObj = new WeatherObervation();`   
 `var windLatestDay = obsObj.GetWindLatestDay(71190);`   
    
 **Vindhastighet senaste månaderna**   
+Skapa ett observationsobjekt och anropa metoden GetWindLatestHour(int Id):    
 `var obsObj = new WeatherObervation();`     
 `var windLatestDay = obsObj.GetWindLatestMonths(71190);`   
    
