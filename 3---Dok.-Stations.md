@@ -27,5 +27,18 @@ Skriv ut resultatet på skärmen och låt användaren välja en parameter
 Vi kan kontrollera att GetWeatherStations() har använt korrekt parameterKey:   
 `Console.WriteLine((from station in stations select station.ParameterKey).FirstOrDefault());`     
    
-   
-Metoden GetWeatherStations()
+      
+    
+
+Metoden GetWeatherStations() returnerar IEnumerable<WeatherStationModel>, där WeatherStationModel innefattas av egenskaperna:   
+* (int) ParameterKey   
+* (DateTime?) DataUpdated   
+* (string) DataSummary   
+* (string) Name   
+* (int) Id    
+* (float) Height   
+* (double) Latitude   
+* (double) Longitude   
+* (DateTime?) Updated   
+* (string) Title   
+* (string) Summary   
