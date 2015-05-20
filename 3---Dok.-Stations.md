@@ -4,8 +4,9 @@ Skapa ett observationsobjekt och anropa metoden GetWeatherStations(int parameter
 `var stations = obsObj.GetWeatherStations(4)`   
 
 I exemplet ovan har parameterKey angetts till 4, vilket innebär att stationer som registrerar _vindhastighet_ kommer att returneras.   
+   
 
-#######Exempel där GetParameters() och GetWeartherStations() används tillsammans   
+######Exempel där GetParameters() och GetWeartherStations() används tillsammans   
 
 Skapa ett observationsobjekt och anropa GetParameters()   
 `var obsObj = new WeatherObservation();`   
@@ -21,6 +22,10 @@ Skriv ut resultatet på skärmen och låt användaren välja en parameter
 `int selectedParameter = Convert.ToInt32(Console.ReadLine());`   
     
 `var stations = obsObj.GetWeatherStations(selectedParameter);`   
+      
+ 
+Vi kan kontrollera att GetWeatherStations() har använt korrekt parameterKey:   
+`Console.WriteLine((from station in stations select station.ParameterKey).FirstOrDefault());`     
    
-Vi kan kontrollera att GetWeatherStations har använt korrekt parameterKey:   
-`Console.WriteLine((from station in stations select station.ParameterKey).FirstOrDefault());`   
+   
+Metoden GetWeatherStations()
