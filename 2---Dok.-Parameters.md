@@ -3,7 +3,7 @@ Skapa ett observationsobjekt och anropa metoden GetParameters():
 `var obsObj = new WeatherObservation;`      
 `var parameters = obsObj.GetParameters();`   
 
-Metoden GetParameters() returnerarar IEnumerable<ParameterModel>, där ParameterModel innehåller:
+Metoden GetParameters() returnerarar `IEnumerable<ParameterModel>`, där ParameterModel innehåller:
 * (double) MinLatitude   
 * (double) MinLongitude   
 * (double) MaxLatitude   
