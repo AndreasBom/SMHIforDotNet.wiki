@@ -6,7 +6,7 @@ Skapa ett observationsobjekt och anropa metoden GetWeatherStations(int parameter
 I exemplet ovan har parameterKey angetts till 4, vilket innebär att stationer som registrerar _vindhastighet_ kommer att returneras.   
    
    
-Metoden GetWeatherStations() returnerar IEnumerable<WeatherStationModel>, där WeatherStationModel innefattas av egenskaperna:   
+Metoden GetWeatherStations() returnerar `IEnumerable<WeatherStationModel>`, där WeatherStationModel innefattas av egenskaperna:   
 * (int) ParameterKey   
 * (DateTime?) DataUpdated   
 * (string) DataSummary   
