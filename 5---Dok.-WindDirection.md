@@ -5,17 +5,17 @@ Data för vindhastighet finns i tre olika perioder, vindhastighet den senaste ti
 **Vindriktning senaste timmen**   
 Skapa ett observationsobjekt och anropa metoden GetWindDirLatestHour(int Id):   
 `var obsObj = new WeatherObservation();`   
-`var windLatestHour = obsObj.GetWindLatestHour(71190)`   
+`var windLatestHour = obsObj.GetWindDirLatestHour(71190)`   
    
 **Vindriktning senaste dygnet**   
 Skapa ett observationsobjekt och anropa metoden GetWindDirLatestDay(int Id):    
 `var obsObj = new WeatherObervation();`   
-`var windLatestDay = obsObj.GetWindLatestDay(71190);`   
+`var windLatestDay = obsObj.GetWindDirLatestDay(71190);`   
    
 **Vindriktning senaste månaderna**   
 Skapa ett observationsobjekt och anropa metoden GetWindDirLatestMonths(int Id):    
 `var obsObj = new WeatherObervation();`     
-`var windLatestDay = obsObj.GetWindLatestMonths(71190);`   
+`var windLatestDay = obsObj.GetWindDirLatestMonths(71190);`   
    
    
 I exemplen ovan hämtas data från Nidingen, som har id 71190.   
