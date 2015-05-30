@@ -18,7 +18,7 @@ Exempel på hur tidpunkt och temperatur kan skrivas ut i ett console-program:
 `}`   
  
    
-    
+ForcastModels egenskaper:
 (double) Longitude   
 (double) Latitude   
 (DateTime) ApprovedTime   
