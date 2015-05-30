@@ -6,16 +6,16 @@ Instansiera ett WeatherForcast-objekt och anropa metoden GetForcast.
 'var forcast = forcastObject.GetForcast(56.663, 16.357);'   
    
 Alternativt anropa den överlagrade metoden som har parametrar av typen string.   
-'var forcastObject = new WeatherForcast();'   
-'var forcast = forcastObject.GetForcast("56,663", "16,357");'   
+`var forcastObject = new WeatherForcast();`   
+`var forcast = forcastObject.GetForcast("56,663", "16,357");`   
    
  Resultatet som returneras är IEnumerable av typen ForcastModel.    
     
 Exempel på hur tidpunkt och temperatur kan skrivas ut i ett console-program:    
-'foreach (var item in forcast)'   
-'{'   
-'    Console.WriteLine(item.ValidTime + item.T);'    
-'}'   
+`foreach (var item in forcast)`   
+`{`   
+`    Console.WriteLine(item.ValidTime + item.T);`    
+`}`   
  
    
     
