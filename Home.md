@@ -1,17 +1,17 @@
-##Vision/Krav/Test
+###Vision/Krav/Test
 * [Projektvision](Projektvision)
 * [Kravspecifikation](Kravspecifikation) 
 * [Testspecifikation](Testspecifikation)
    
-##Iterationsplaner
+###Iterationsplaner
 * [Iterationsplaner](Iterationsplaner)
 
 
 ###Demonstrationssida   
-[andreasbom.se](http://www.andreasbom.se)
+* [andreasbom.se](http://www.andreasbom.se)
 
    
-##Övrigt   
+###Övrigt   
 * [Referenslitteratur] (Referenslitteratur)  
 
 
