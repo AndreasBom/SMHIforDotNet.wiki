@@ -2,8 +2,8 @@
 Prognoser för utvalt område hämtas timme för timme de två första dygnen, och därefter sex gånger per dygn i totalt tio dygn. Metoden tar två parametrar, latitud och longitud, och de kan antingen vara av typen double eller string. 
 
 Instansiera ett WeatherForcast-objekt och anropa metoden GetForcast.   
-'var forcastObject = new WeatherForcast();'   
-'var forcast = forcastObject.GetForcast(56.663, 16.357);'   
+`var forcastObject = new WeatherForcast();`   
+`var forcast = forcastObject.GetForcast(56.663, 16.357);`   
    
 Alternativt anropa den överlagrade metoden som har parametrar av typen string.   
 `var forcastObject = new WeatherForcast();`   
