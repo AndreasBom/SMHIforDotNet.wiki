@@ -51,10 +51,10 @@ Här samlar jag ett axplock av referenser som jag har studerat för att kunna ge
 
    
 
-
-
-##TODO
-####Referenser som ej har hunnits att studeras
+###LINQ/Lambda
 [Lambada](http://tech.pro/tutorial/716/csharp-tutorial-the-lambda-operator)   
 [Lambada](http://blogs.msdn.com/b/ericwhite/archive/2006/10/03/lambda-expressions.aspx)   
+   
+
+###Mock
 [Moq](https://github.com/Moq/moq4/wiki/Quickstart)
