@@ -20,5 +20,5 @@ I dagsläget kan följande data hämtas:
 
 Ett typiskt scenario för att hämta data är att först välja parameter, därefter station och sist vilken period datan ska avse. 
 
-Data sparas i cacheminnet under en tidsperiod som bestämt av http-protokollets 'max-age'. Om max-age är null (ex. GetStations(), GetPArameters()) så cachas datan i 60 minuter. 
+Data sparas i cacheminnet under en tidsperiod som bestämt av http-protokollets 'max-age'. Om max-age är null (ex. GetStations(), GetParameters()) så cachas datan i 60 minuter. 
     
