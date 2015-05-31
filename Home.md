@@ -2,6 +2,7 @@
 * [Projektvision](Projektvision)
 * [Kravspecifikation](Kravspecifikation) 
 * [Testspecifikation](Testspecifikation)
+* [Slutrapport](Slutrapport)
    
 ###Iterationsplaner
 * [Iterationsplaner](Iterationsplaner)
