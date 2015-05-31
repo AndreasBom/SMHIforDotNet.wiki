@@ -1,5 +1,6 @@
 #SMHIdotNET
 ## Slutrapport   
+######[Slutrapport som pdf](https://github.com/1dv430/ab22cw-project/blob/master/PostMortem/Post_Mortem_AndreasBom.pdf)
    
 ###Abstrakt
 SMHIdotNET är en API wrapper av SMHI’s väderdata, för användning i Microsoft .NET-miljö.  SMHI levererar prognoser och observationer genom arkitekturen REST. Genom att samla funktionalitet i en API wrapper, kan väderdata hämtas med enkla metodanrop. Användaren av API’et behöver inte känna till tekniken bakom, och det reducerar mängden kod. Detta förenklar och effektiviserar programmeringen. API’et är skrivet i C# och utvecklingen har skett genom Test Driven Development (TDD).    
