@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ###Vision/Krav/Test
 * [Projektvision](Projektvision)
 * [Kravspecifikation](Kravspecifikation) 
@@ -26,3 +27,6 @@
 
 
 
+=======
+Welcome to the SMHIforDotNet wiki!
+>>>>>>> b2ec535f9d98c551c1bee0abe0a4144161890359
